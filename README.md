@@ -1,0 +1,61 @@
+<p align="center">
+  <img src="media/mark.png" width="102" alt="捏景雀纸雀标识">
+</p>
+<h1 align="center">捏景雀 · NieJingQue</h1>
+<p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
+<p align="center">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.0 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+</p>
+<p align="center">
+  <a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+</p>
+
+![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
+
+**捏景雀** 是一款基于 Godot 的二维、三维场景创作工具。你可以在画布上铺路、画水、调天气，也可以飞到三维场景中搭房子，再切回编辑视角调整每一扇窗。
+
+> **Windows 预览版正在内部测试。** 本仓库提供实机演示、操作说明和独立取景示例。编辑器暂未开放下载，暂不开源。可以通过仓库右上角的 **Watch → Custom → Releases** 订阅后续发行通知。
+
+## 第一棵樱花树用了 119 块，第二棵只点了一下
+
+在全屏建造模式里，用不同尺寸的方块搭出树干和树冠。框选整棵树，存入「我的笔刷」。切换到另一张地图，调整角度和大小，把它种在桥头。想让两棵树长得不一样，还能单独修改其中一根枝条。
+
+![从我的笔刷中取出花灯樱，缩放并放到桥的另一侧](media/stamp.webp)
+
+## 从首页进入创作
+
+打开样板就能从副本开始。想自己起笔，可以新建空白画布或三维草坡，离开后再从首页接着做。
+
+![捏景雀创作首页](media/home.webp)
+
+### 二维画布 · 南林溪桥
+
+选一棵青栎，沿河岸点几下，再把时刻拖到傍晚。左手边挑素材，右手边调天气和图层，笔刷与视图控制就在画布旁。
+
+![南林溪桥，二维画布与环境参数](media/edit.webp)
+
+### 三维工作台 · 樱渡茶庭
+
+按 **F10** 进入全屏建造，按 **Tab** 换笔刷。回到工作台后能继续调光、改材质，也可以点「试玩」走到桥上，看看树冠会不会遮住屋檐。
+
+![樱渡茶庭在三维编辑器中打开](media/garden.webp)
+
+<a id="gallery"></a>
+
+## 场景画廊
+
+| [极光雪境](media/vx_frost.webp) · 雪松与暖窗 | [霓虹雨城](media/vx_neon.webp) · 雨夜街巷 |
+| :--- | :--- |
+| ![极光雪境](media/vx_frost.webp) | ![霓虹雨城](media/vx_neon.webp) |
+| **[樱溪小筑](media/cottage.webp)** · 溪畔春色 | **[浮泉井](media/side_ascent.webp)** · 地上与地下 |
+| ![樱溪小筑](media/cottage.webp) | ![浮泉井](media/side_ascent.webp) |
+| **[风铃溪谷](media/valley.webp)** · 林间小径 | **[樱渡茶庭](media/vx_teagarden.webp)** · 云上庭院 |
+| ![风铃溪谷](media/valley.webp) | ![樱渡茶庭](media/vx_teagarden.webp) |
+
+工作台截图取自 Windows 开发预览版。画廊展示场景视口，动图节选自实机建造回放《把春天搭到云上》，含加速、运镜和字幕。
+
+## 在 Godot 里试一试
+
+已有自己的三维场景？把 [环绕取景脚本](examples/orbit_preview.gd) 挂到场景中心的空节点上，就能预览围绕建筑移动的镜头。这个独立示例可以直接在 Godot 4.8 中使用。
+
+[示例说明](examples/) · [使用范围与署名](NOTICE.md) · [提交建议](https://github.com/GGBond2424648901/NieJingQue/issues)
