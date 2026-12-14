@@ -2,7 +2,7 @@
 
 捏景雀（NieJingQue）为闭源开发中的场景创作工具。本仓库公开展示产品、操作指南和独立示例。未授予编辑器源码、商标、图标、场景或其他素材的再分发许可。
 
-[环绕取景脚本](examples/orbit_preview.gd) 可复制到自己的 Godot 工程中使用及修改。此许可仅适用于该文件。
+[环绕取景脚本](examples/orbit_preview.gd) 仅供个人非商业学习与测试。商业使用须取得作者事先书面授权，详见[使用条款](LICENSE.md)。
 
 Godot Engine 按 [MIT 许可](https://godotengine.org/license/) 分发。引擎和第三方素材的权利归各自权利人。捏景雀是独立项目，与 Godot 官方没有隶属关系。
 

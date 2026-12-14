@@ -1,3 +1,4 @@
+# © 2026 GGBond2424648901 · Personal, noncommercial study only. See LICENSE.md.
 extends Node3D
 ## 挂到场景中央的空 Node3D。相机从半径 radius 处环绕，不修改原场景物件。
 @export_range(1.0, 100.0) var radius := 12.0
