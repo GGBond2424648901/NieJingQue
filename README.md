@@ -4,10 +4,10 @@
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
 <p align="center">
-  <img src="media/status.svg" width="650" alt="开发预览 0.2.5 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.6 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.5-preview/NieJingQue-0.2.5-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.6-preview/NieJingQue-0.2.6-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
@@ -25,16 +25,16 @@
 <strong>QQ 群 · Godot场景编辑器</strong><br>
 群号 <code>1004102972</code><br><br>
 用手机 QQ 扫左侧二维码，或搜索群号加入。进群后向作者领取捏景雀激活码。<br><br>
-<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.5-preview/NieJingQue-0.2.5-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 500 MiB<br>
+<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.6-preview/NieJingQue-0.2.6-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 500 MiB<br>
 完整解压后双击 <code>Setup.exe</code>，选择安装目录和桌面快捷方式，点「下一步」输入激活码。安装完成后从桌面双击「捏景雀」进入首页。<br><br>
 每个激活码限一台设备。请勿在群聊或公开留言中发送激活码、设备码。
 </td>
 </tr>
 </table>
 
-**激活无需登录 ChatGPT。** 遇到“无效的 JSON 基元”，请使用新版安装器的「检测连接」。本机连不上时，可在另一台联网设备上[协助激活](docs/guide.md#连接检测与协助激活)，仅绑定原电脑。请勿公开申请或回执。
+**请领取 0.2.6 新码，激活无需登录 ChatGPT。** 旧码和旧回执不通用。点击「检测连接」可先检查网络。本机连不上时，可在另一台联网设备上[协助激活](docs/guide.md#连接检测与协助激活)，仅绑定原电脑。请勿公开申请或回执。
 
-安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.5-preview)
+安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.6-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 
