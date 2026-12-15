@@ -4,10 +4,10 @@
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
 <p align="center">
-  <img src="media/status.svg" width="650" alt="开发预览 0.2.6 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.7 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.6-preview/NieJingQue-0.2.6-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.7-preview/NieJingQue-0.2.7-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
@@ -25,16 +25,18 @@
 <strong>QQ 群 · Godot场景编辑器</strong><br>
 群号 <code>1004102972</code><br><br>
 用手机 QQ 扫左侧二维码，或搜索群号加入。进群后向作者领取捏景雀激活码。<br><br>
-<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.6-preview/NieJingQue-0.2.6-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 500 MiB<br>
+<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.7-preview/NieJingQue-0.2.7-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
 完整解压后双击 <code>Setup.exe</code>，选择安装目录和桌面快捷方式，点「下一步」输入激活码。安装完成后从桌面双击「捏景雀」进入首页。<br><br>
 每个激活码限一台设备。请勿在群聊或公开留言中发送激活码、设备码。
 </td>
 </tr>
 </table>
 
-**请领取 0.2.6 新码，激活无需登录 ChatGPT。** 旧码和旧回执不通用。点击「检测连接」可先检查网络。本机连不上时，可在另一台联网设备上[协助激活](docs/guide.md#连接检测与协助激活)，仅绑定原电脑。请勿公开申请或回执。
+**升级请先领取 0.2.7 新码。** 保存并备份作品，退出编辑器。旧版激活码和回执不通用。首次激活时请粘贴作者私发的完整一行，包括末尾的 `@入口`。无需登录 GitHub 或 ChatGPT。
 
-安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.6-preview)
+连接失败时，可在安装器中点[协助激活](docs/guide.md#连接检测与协助激活)，把申请私发给作者。已绑定的用户需要换入口时，在验证窗口单独粘贴最新的 `@入口` 即可。请勿在群聊或公开 Issue 中发布申请和回执。
+
+安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.7-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 
@@ -60,7 +62,9 @@
 
 按 **F10** 进入全屏建造，按 **Tab** 换笔刷。回到工作台后能继续调光、改材质，也可以点「试玩」走到桥上，看看树冠会不会遮住屋檐。
 
-![樱渡茶庭在三维编辑器中打开](media/garden.webp)
+**0.2.7 新增场景光影面板。** 在顶部点「光影」，选择「柔雾」，再按住「对比」看看树下的阴影。你还可以调节天空补光和光线高度。木纹与苔岩也有了更细致的表面纹理。
+
+![捏景雀 0.2.7 实机画面，樱渡茶庭的柔雾预览与光影参数](media/daylight-027.jpg)
 
 <a id="gallery"></a>
 
