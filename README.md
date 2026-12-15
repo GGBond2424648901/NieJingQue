@@ -4,10 +4,10 @@
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
 <p align="center">
-  <img src="media/status.svg" width="650" alt="开发预览 0.2.7 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.8 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.7-preview/NieJingQue-0.2.7-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.8-preview/NieJingQue-0.2.8-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
@@ -25,18 +25,18 @@
 <strong>QQ 群 · Godot场景编辑器</strong><br>
 群号 <code>1004102972</code><br><br>
 用手机 QQ 扫左侧二维码，或搜索群号加入。进群后向作者领取捏景雀激活码。<br><br>
-<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.7-preview/NieJingQue-0.2.7-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
+<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.8-preview/NieJingQue-0.2.8-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
 完整解压后双击 <code>Setup.exe</code>，选择安装目录和桌面快捷方式，点「下一步」输入激活码。安装完成后从桌面双击「捏景雀」进入首页。<br><br>
 每个激活码限一台设备。请勿在群聊或公开留言中发送激活码、设备码。
 </td>
 </tr>
 </table>
 
-**升级请先领取 0.2.7 新码。** 保存并备份作品，退出编辑器。旧版激活码和回执不通用。首次激活时请粘贴作者私发的完整一行，包括末尾的 `@入口`。无需登录 GitHub 或 ChatGPT。
+**0.2.7 用户可保留原授权升级到 0.2.8。** 保存作品并退出编辑器，使用原 Windows 账户。0.2.6 及更早的云端激活码不通用。首次激活时请粘贴作者私发的完整一行，包括末尾的 `@入口`。无需登录 GitHub 或 ChatGPT。
 
 连接失败时，可在安装器中点[协助激活](docs/guide.md#连接检测与协助激活)，把申请私发给作者。已绑定的用户需要换入口时，在验证窗口单独粘贴最新的 `@入口` 即可。请勿在群聊或公开 Issue 中发布申请和回执。
 
-安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.7-preview)
+安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.8-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 

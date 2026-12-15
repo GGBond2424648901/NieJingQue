@@ -2,19 +2,25 @@
 
 ## 安装 Windows 预览版
 
-下载 [捏景雀 0.2.7 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.7-preview/NieJingQue-0.2.7-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.7-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
+下载 [捏景雀 0.2.8 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.8-preview/NieJingQue-0.2.8-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.8-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
 
 **首次安装**　默认安装在 Windows 的 Program Files 下。点「更改…」选择其他磁盘或文件夹，安装器会追加 NieJingQue Studio 子目录。也可以直接填写空目录。保留「在桌面创建『捏景雀』快捷方式」即可从桌面启动。点「下一步」继续。
 
-![安装目录、空间与桌面快捷方式选项](../media/installer-027.png)
+![安装目录、空间与桌面快捷方式选项](../media/installer-028.png)
 
-**从旧版升级**　先保存并备份作品，退出编辑器。加入 [QQ 群 1004102972](../README.md#activation)，私信作者领取 0.2.7 新码。旧版激活码、设备申请和回执不通用。升级时确认安装目录，需要迁移安装目录时请先备份作品并卸载旧版。
+**从旧版升级**　先保存并备份作品，退出编辑器。加入 [QQ 群 1004102972](../README.md#activation)，首次使用请私信作者领码。已激活的 0.2.7 用户可沿用原授权，若提示联网请单独填最新的 `@入口`。0.2.6 及更早的云端激活码不通用。升级时确认安装目录，需要迁移安装目录时请先备份作品并卸载旧版。
 
 **首次激活**　粘贴作者发来的完整一行，保留末尾的 `@入口`。阅读条款并同意后点「激活并安装」。首次成功会绑定当前 Windows 账户的设备密钥并开始计时。安装需要管理员批准。本版采用内部测试签名，Windows 可能提示未知发布者。请核实来源和校验值，无需导入证书或关闭系统保护。
 
+### 同机重试与重发
+
+同一台电脑、同一 Windows 账户下，原码在有效期内可反复重试。原码丢失时，请在安装器中点「复制设备码」，将设备码和原码尾号私发作者。确认重发后，请在验证窗口或安装器中粘贴整行新码。若使用协助激活，请重新生成申请。
+
+重发只替换核对过的那一枚码，原到期日不变。旧码及旧续期凭证停止联网使用，已签发的离线凭证可能持续到原凭证到期。
+
 ### 连接检测与协助激活
 
-![安装器中的检测连接与协助激活入口](../media/activation-027.png)
+![安装器中的检测连接与协助激活入口](../media/activation-028.png)
 
 **检测连接**　先粘贴含有 `@入口` 的完整激活信息，再点「检测连接」。此步骤不会提交激活码或绑定设备。设备校验通过境外 HTTPS 隧道连接作者的授权服务，无需登录 GitHub 或 ChatGPT。
 
