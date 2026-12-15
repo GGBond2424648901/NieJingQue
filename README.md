@@ -7,14 +7,32 @@
   <img src="media/status.svg" width="650" alt="开发预览 0.2.3 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
 
 **捏景雀** 是一款基于 Godot 的二维、三维场景创作工具。你可以在画布上铺路、画水、调天气，也可以飞到三维场景中搭房子，再切回编辑视角调整每一扇窗。
 
-> **[下载捏景雀 0.2.3 · Windows x64](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip)**　约 500 MiB，需作者发放的激活码。完整解压后双击 **Setup.exe**。请勿在公开留言中发送激活码或设备码。首次需联网验证，安装器使用内部测试签名。[发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.3-preview)
+<a id="activation"></a>
+
+## 进群获取激活码
+
+<table>
+<tr>
+<td align="center" width="238"><a href="media/qq-group.png"><img src="media/qq-group.png" width="210" alt="用手机 QQ 扫码加入 Godot场景编辑器，群号 1004102972"></a></td>
+<td>
+<strong>QQ 群 · Godot场景编辑器</strong><br>
+群号 <code>1004102972</code><br><br>
+用手机 QQ 扫左侧二维码，或搜索群号加入。进群后向作者领取捏景雀激活码。<br><br>
+<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 500 MiB<br>
+完整解压后双击 <code>Setup.exe</code>，输入激活码，点击「激活并安装」。<br><br>
+每个激活码限一台设备。请勿在群聊或公开留言中发送激活码、设备码。
+</td>
+</tr>
+</table>
+
+首次激活需要联网，安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.3-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 
