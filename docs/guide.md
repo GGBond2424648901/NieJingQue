@@ -2,13 +2,21 @@
 
 ## 安装 Windows 预览版
 
-下载 [捏景雀 0.2.3 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.3-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
+下载 [捏景雀 0.2.4 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.4-preview/NieJingQue-0.2.4-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.4-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
 
-![捏景雀安装器中的纸雀、霞光和湖面动效预览](../media/setup.webp)
+**首次安装**　默认安装在 Windows 的 Program Files 下。点「更改…」选择其他磁盘或文件夹，安装器会追加 NieJingQue Studio 子目录。也可以直接填写空目录。保留「在桌面创建『捏景雀』快捷方式」即可从桌面启动。点「下一步」继续。
+
+![安装目录、空间与桌面快捷方式选项](../media/installer-024.png)
+
+**从 0.2.3 升级**　保存作品并退出编辑器。运行新包的 Setup.exe，安装器沿用原目录。如果提示已有本机凭证，可留空激活码，勾选同意后联网续期。需要迁移安装目录时，请先备份作品并卸载旧版。
 
 输入作者私发的激活码，阅读使用条款并同意联网校验，点「激活并安装」。首次验证需要访问境外服务。每码绑定一台设备，指定设备时可点「复制设备码」私发给作者。安装需要管理员批准。本版使用内部测试签名，Windows 可能提示未知发布者。请核实来源，无需导入证书或关闭系统保护。
 
-右上角可关闭动效。安装完成后点「开始创作」。下次从开始菜单的「捏景雀 · 云端授权」进入首页。
+安装器右上角可关闭安装动效。完成页显示实际安装路径，点「打开安装目录」可查看文件。点「开始创作」，或双击桌面的「捏景雀」，即可进入首页。未创建桌面快捷方式时，从开始菜单的「捏景雀 · 云端授权」打开。
+
+启动时，纸雀从湖面上空飞入，随后淡入创作首页。单击或按键可跳过。
+
+![纸雀飞入捏景雀创作首页的实机录制](../media/boot-024.webp)
 
 ## 从一条溪流开始
 
