@@ -4,17 +4,17 @@
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
 <p align="center">
-  <img src="media/status.svg" width="650" alt="开发预览 0.2.0 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.3 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
 
 **捏景雀** 是一款基于 Godot 的二维、三维场景创作工具。你可以在画布上铺路、画水、调天气，也可以飞到三维场景中搭房子，再切回编辑视角调整每一扇窗。
 
-> **Windows 预览版正在内部测试。** 本仓库提供实机演示、操作说明和独立取景示例。编辑器暂未开放下载，暂不开源。可以通过仓库右上角的 **Watch → Custom → Releases** 订阅后续发行通知。
+> **[下载捏景雀 0.2.3 · Windows x64](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip)**　约 500 MiB，需作者发放的激活码。完整解压后双击 **Setup.exe**。请勿在公开留言中发送激活码或设备码。首次需联网验证，安装器使用内部测试签名。[发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.3-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 

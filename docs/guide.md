@@ -1,6 +1,14 @@
 # 第一次造景
 
-以下步骤对应开发预览版，当前仓库仅提供展示和独立取景示例。
+## 安装 Windows 预览版
+
+下载 [捏景雀 0.2.3 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.3-preview/NieJingQue-0.2.3-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.3-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
+
+![捏景雀安装器中的纸雀、霞光和湖面动效预览](../media/setup.webp)
+
+输入作者私发的激活码，阅读使用条款并同意联网校验，点「激活并安装」。首次验证需要访问境外服务。每码绑定一台设备，指定设备时可点「复制设备码」私发给作者。安装需要管理员批准。本版使用内部测试签名，Windows 可能提示未知发布者。请核实来源，无需导入证书或关闭系统保护。
+
+右上角可关闭动效。安装完成后点「开始创作」。下次从开始菜单的「捏景雀 · 云端授权」进入首页。
 
 ## 从一条溪流开始
 
