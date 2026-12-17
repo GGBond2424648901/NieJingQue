@@ -1,16 +1,22 @@
 # 第一次造景
 
-## 安装 Windows 预览版
+## 免安装版与安装版任选其一
 
-下载 [捏景雀 0.2.9 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.9-preview/NieJingQue-0.2.9-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.9-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
+**免安装版**　[下载 Portable 压缩包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.10-preview/NieJingQue-0.2.10-Windows-x64-Portable.zip)，完整解压到本地新文件夹，保留 .godot 子目录。打开 NieJingQue-0.2.10 文件夹，双击 **Launch.exe**。作品请另存到程序目录以外。此版本不使用 Windows Installer。
+
+### 使用 Windows 安装版
+
+下载 [捏景雀 0.2.10 安装包](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.10-preview/NieJingQue-0.2.10-Windows-x64.zip)，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.10-preview)检查 SHA-256。GitHub 的 Source code 压缩包只有展示资料和独立示例。请完整解压安装包，保留 MSI 的文件名，双击同目录的 **Setup.exe**。
 
 **首次安装**　默认安装在 Windows 的 Program Files 下。点「更改…」选择其他磁盘或文件夹，安装器会追加 NieJingQue Studio 子目录。也可以直接填写空目录。保留「在桌面创建『捏景雀』快捷方式」即可从桌面启动。点击「立即安装」，按 Windows 提示批准安装。
 
-![安装目录、空间与桌面快捷方式选项](../media/installer-029.png)
+![安装目录、空间与桌面快捷方式选项](../media/installer-0210.png)
 
-**离线使用**　0.2.9 不再需要激活码、设备绑定、登录或联网续期。首次使用和旧版升级的安装过程相同。
+**离线使用**　0.2.10 不再需要激活码、设备绑定、登录或联网续期。首次使用和旧版升级的安装过程相同。
 
 **从旧版升级**　先保存并备份作品，退出编辑器，再运行新版安装程序。识别到旧安装时，确认原目录并点击「立即更新」。若仍提示激活，请确认打开的是新版开始菜单入口。保留原 Windows 用户目录和自己另存的工程。
+
+**安装错误 110**　Windows 无法打开指定的设备或文件。安装器会自动复制安装文件到临时目录，复核 SHA-256 后重试一次。若仍失败，可直接使用上方免安装版。需要定位问题时点「查看日志」，请先遮住用户名、个人路径等信息。
 
 **核对来源**　安装器使用内部测试签名，Windows 可能提示未知发布者。请比对发行页公布的校验值，无需导入证书或关闭系统保护。遇到安装文件校验失败，请从发行页重新下载并完整解压。
 

@@ -4,10 +4,10 @@
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
 <p align="center">
-  <img src="media/status.svg" width="650" alt="开发预览 0.2.9 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.10 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.9-preview/NieJingQue-0.2.9-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#community"><b>加入交流群</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.10-preview/NieJingQue-0.2.10-Windows-x64.zip"><b>Windows 安装版</b></a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.10-preview/NieJingQue-0.2.10-Windows-x64-Portable.zip"><b>免安装版</b></a>　·　<a href="#community"><b>加入交流群</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
@@ -18,6 +18,8 @@
 
 ## 下载即用 · 无需激活
 
+**遇到安装错误 110？**　[下载免安装版](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.10-preview/NieJingQue-0.2.10-Windows-x64-Portable.zip)，完整解压到本地新文件夹，双击 **Launch.exe** 进入创作首页。两版的编辑功能和场景样板相同，任选一版即可。
+
 <table>
 <tr>
 <td align="center" width="238"><a href="media/qq-group.png"><img src="media/qq-group.png" width="210" alt="用手机 QQ 扫码加入 Godot场景编辑器，群号 1004102972"></a></td>
@@ -25,7 +27,7 @@
 <strong>QQ 群 · Godot场景编辑器</strong><br>
 群号 <code>1004102972</code><br><br>
 想交流作品、反馈问题或了解更新，可以扫码或搜索群号加入。<br><br>
-<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.9-preview/NieJingQue-0.2.9-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
+<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.10-preview/NieJingQue-0.2.10-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
 完整解压后双击 <code>Setup.exe</code>，确认目录和桌面快捷方式，点击「立即安装」。完成后点「开始创作」进入首页。<br><br>
 首次安装、启动与日常创作均无需联网激活，也不需要加入群聊。
 </td>
@@ -36,7 +38,7 @@
 
 若仍看到旧版验证窗口，请从开始菜单打开「捏景雀 · 场景编辑器」。[查看安装步骤](docs/guide.md)
 
-安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.9-preview)
+安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.10-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 
