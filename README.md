@@ -4,19 +4,19 @@
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>用笔刷画出一条溪，用方块搭起一座桥，再走进自己创造的世界。</b></p>
 <p align="center">
-  <img src="media/status.svg" width="650" alt="开发预览 0.2.8 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
+  <img src="media/status.svg" width="650" alt="开发预览 0.2.9 · Windows x64 · Godot 4.8 · 2D / 3D · 闭源">
 </p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.8-preview/NieJingQue-0.2.8-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#activation"><b>进群获取激活码</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.9-preview/NieJingQue-0.2.9-Windows-x64.zip"><b>下载 Windows 预览版</b></a>　·　<a href="#community"><b>加入交流群</b></a>　·　<a href="#gallery">场景画廊</a>　·　<a href="docs/guide.md">操作指南</a>　·　<a href="examples/">Godot 示例</a>　·　<a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">反馈建议</a>
 </p>
 
 ![极光下的樱渡茶庭，沿桥走向灯火](media/sky.webp)
 
 **捏景雀** 是一款基于 Godot 的二维、三维场景创作工具。你可以在画布上铺路、画水、调天气，也可以飞到三维场景中搭房子，再切回编辑视角调整每一扇窗。
 
-<a id="activation"></a>
+<a id="community"></a>
 
-## 进群获取激活码
+## 下载即用 · 无需激活
 
 <table>
 <tr>
@@ -24,19 +24,19 @@
 <td>
 <strong>QQ 群 · Godot场景编辑器</strong><br>
 群号 <code>1004102972</code><br><br>
-用手机 QQ 扫左侧二维码，或搜索群号加入。进群后向作者领取捏景雀激活码。<br><br>
-<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.8-preview/NieJingQue-0.2.8-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
-完整解压后双击 <code>Setup.exe</code>，选择安装目录和桌面快捷方式，点「下一步」输入激活码。安装完成后从桌面双击「捏景雀」进入首页。<br><br>
-每个激活码限一台设备。请勿在群聊或公开留言中发送激活码、设备码。
+想交流作品、反馈问题或了解更新，可以扫码或搜索群号加入。<br><br>
+<a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.9-preview/NieJingQue-0.2.9-Windows-x64.zip"><strong>下载 Windows x64 安装包</strong></a>　约 501 MiB<br>
+完整解压后双击 <code>Setup.exe</code>，确认目录和桌面快捷方式，点击「立即安装」。完成后点「开始创作」进入首页。<br><br>
+首次安装、启动与日常创作均无需联网激活，也不需要加入群聊。
 </td>
 </tr>
 </table>
 
-**0.2.7 用户可保留原授权升级到 0.2.8。** 保存作品并退出编辑器，使用原 Windows 账户。0.2.6 及更早的云端激活码不通用。首次激活时请粘贴作者私发的完整一行，包括末尾的 `@入口`。无需登录 GitHub 或 ChatGPT。
+**从旧版升级**　先保存并备份作品，退出编辑器，再运行新版安装程序。已激活和从未激活的用户都可以安装，无需输入任何代码。
 
-连接失败时，可在安装器中点[协助激活](docs/guide.md#连接检测与协助激活)，把申请私发给作者。已绑定的用户需要换入口时，在验证窗口单独粘贴最新的 `@入口` 即可。请勿在群聊或公开 Issue 中发布申请和回执。
+若仍看到旧版验证窗口，请从开始菜单打开「捏景雀 · 场景编辑器」。[查看安装步骤](docs/guide.md)
 
-安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.8-preview)
+安装器使用内部测试签名。[查看发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.9-preview)
 
 **闭源专有软件 · 未经作者书面授权禁止商用**　[查看条款](LICENSE.md) · [联系作者申请商业授权](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
 
