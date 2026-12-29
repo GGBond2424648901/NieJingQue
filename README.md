@@ -1,9 +1,9 @@
 <p align="center"><img src="media/mark.png" width="78" alt="捏景雀纸雀标识"></p>
 <h1 align="center">捏景雀 · NieJingQue</h1>
 <p align="center"><b>在溪边点一盏灯，调到傍晚，走上桥看看。</b></p>
-<p align="center"><img src="media/status-0212.svg" width="650" alt="预览版 0.2.12 · Windows x64 · Godot 4.8 · 二维和三维场景编辑 · 闭源"></p>
+<p align="center"><img src="media/status-0213.svg" width="650" alt="预览版 0.2.13 · Windows x64 · Godot 4.8 · 二维和三维场景编辑 · 闭源"></p>
 <p align="center">
-  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Windows-x64.zip"><b>下载 Windows 版</b></a>　 ·　 <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Demo.mp4"><b>下载演示视频</b></a>　 ·　 <a href="docs/guide.md">快速上手</a>　 ·　 <a href="#gallery">五个样板</a>　 ·　 <a href="#community">加入交流群</a>
+  <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.13-preview/NieJingQue-0.2.13-Windows-x64.zip"><b>下载 Windows 版</b></a>　 ·　 <a href="https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Demo.mp4"><b>下载演示视频</b></a>　 ·　 <a href="docs/guide.md">快速上手</a>　 ·　 <a href="#gallery">五个样板</a>　 ·　 <a href="#community">加入交流群</a>
 </p>
 
 [![捏景雀实机操作回放，点击下载完整 MP4](media/tour-0212.webp)](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Demo.mp4)
@@ -14,13 +14,15 @@
 
 ## 打开就能创作
 
-[下载同一份 ZIP](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Windows-x64.zip)，约 **825 MiB**。先完整解压，再选择启动方式。
+**0.2.13 支持整文件夹导入。** 在「自由搭建」里拖入模型和贴图文件夹，确认清单后从「本次导入」选中模型，点「用作笔刷」，在场景里单击放置。[查看贴图命名和导入步骤](docs/guide.md#批量导入自己的素材)
+
+[下载同一份 ZIP](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.13-preview/NieJingQue-0.2.13-Windows-x64.zip)，约 **825 MiB**。先完整解压，再选择启动方式。
 
 | 想先看看 | 想安装或更新 |
 | --- | --- |
 | 打开 **Studio** 文件夹，双击 **Launch.exe**。 | 双击 **Setup.exe**，保留同目录的 MSI 文件和 Studio 文件夹。 |
 
-两种方式均可离线使用，无需激活。更新前请保存并备份作品，退出旧版。安装器使用内部测试签名，Windows 可能提示未知发布者。[发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.12-preview) · [安装和常见问题](docs/guide.md)
+两种方式均可离线使用，无需激活。更新前请保存并备份作品，退出旧版。安装器使用内部测试签名，Windows 可能提示未知发布者。[发行说明与校验值](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.13-preview) · [安装和常见问题](docs/guide.md)
 
 [![创作首页，从南林溪桥继续编辑，或新建二维、三维、自由搭建场景](media/home-0212.jpg)](media/home-0212.jpg)
 
@@ -72,4 +74,4 @@
 <td><strong>QQ 群 · Godot场景编辑器</strong><br>群号 <code>1004102972</code><br><br>欢迎分享作品。反馈问题时请附上版本、样板名称和复现步骤，遮住个人路径。<br><br><a href="https://github.com/GGBond2424648901/NieJingQue/issues/new/choose">提交问题或建议</a> · <a href="docs/guide.md">操作指南</a></td></tr>
 </table>
 
-**0.2.12 是闭源预览版，仅限个人非商业体验。** 未经作者书面授权禁止商用和再分发。[本版发行与使用说明](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.12-preview) · [仓库条款](LICENSE.md) · [素材与第三方署名](NOTICE.md) · [商业授权咨询](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)
+**0.2.13 是闭源预览版，仅限个人非商业体验。** 未经作者书面授权禁止商用和再分发。[本版发行与使用说明](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.13-preview) · [仓库条款](LICENSE.md) · [素材与第三方署名](NOTICE.md) · [商业授权咨询](https://github.com/GGBond2424648901/NieJingQue/issues/new?template=commercial.md)

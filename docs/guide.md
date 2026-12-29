@@ -1,10 +1,10 @@
 # 第一次用捏景雀
 
-[下载 Windows x64 精选预览版](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Windows-x64.zip)　·　[看操作视频](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Demo.mp4)　·　[返回首页](../README.md)
+[下载 Windows x64 精选预览版](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.13-preview/NieJingQue-0.2.13-Windows-x64.zip)　·　[看操作视频](https://github.com/GGBond2424648901/NieJingQue/releases/download/v0.2.12-preview/NieJingQue-0.2.12-Demo.mp4)　·　[返回首页](../README.md)
 
 ## 安装或直接打开
 
-下载 **NieJingQue-0.2.12-Windows-x64.zip**，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.12-preview)的 SHA-256 校验文件。完整解压到一个新文件夹，打开 `NieJingQue-0.2.12`。GitHub 自动生成的 Source code 下载项只含公开展示资料与示例。
+下载 **NieJingQue-0.2.13-Windows-x64.zip**，对照[发行页](https://github.com/GGBond2424648901/NieJingQue/releases/tag/v0.2.13-preview)的 SHA-256 校验文件。完整解压到一个新文件夹，打开 `NieJingQue-0.2.13`。GitHub 自动生成的 Source code 下载项只含公开展示资料与示例。
 
 | 想怎么用 | 打开哪个文件 |
 | --- | --- |
@@ -19,6 +19,15 @@
 - Windows 可能因内部测试签名提示未知发布者。请核对发行来源和校验值，无需导入证书或关闭系统保护。
 - 如果提示安装文件不完整，请重新解压整个 ZIP。遇到安装错误 110，可以先用同一份解压目录里的 `Studio\Launch.exe`，反馈时请遮住日志中的个人路径。
 - 默认图形模式无法正常显示时，可在 Studio 文件夹中运行 `Launch.exe --compatibility`。
+
+## 批量导入自己的素材
+
+1. 从创作首页进入「自由搭建」，把文件夹拖进编辑窗口。也可以在「我的素材」点「文件夹」。
+2. 查看分类、重复项和缺失的依赖，确认后再导入。GLB 可以直接导入，使用 glTF 请保留原来的二进制文件、贴图和相对目录。单个模型连同依赖不超过 64 MiB。
+3. 在「本次导入」搜索模型，拖动预览检查朝向。点「用作笔刷」，在地面上单击放置或拖动连刷。选中物件可另存为自己的笔刷。
+4. 独立贴图可用相同前缀命名，例如 `wood_BaseColor.jpg`、`wood_NormalGL.jpg`、`wood_Roughness.jpg`。选中场景里的模型，再选择配好的材质，点「应用到选区」。
+
+导入的素材保存在当前 Windows 用户的数据目录中。跨电脑迁移时请保留作品的素材依赖。
 
 ## 先走一遍南林溪桥
 
